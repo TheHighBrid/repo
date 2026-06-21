@@ -1,2 +1,7 @@
 __MACOSX
 .DS_Store
+__pycache__/
+.pytest_cache/
+*.pyc
+jobhunter.json
+applications/
